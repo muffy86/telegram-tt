@@ -136,7 +136,7 @@
     "emoji-data-ios": "git+https://github.com/korenskoy/emoji-data-ios#443f1c9",
     "idb-keyval": "^6.2.2",
     "lowlight": "^3.3.0",
-    "music-metadata": "^11.10.0",
+    "music-metadata": "^11.12.3",
     "opus-recorder": "github:Ajaxy/opus-recorder#116830a",
     "os-browserify": "^0.3.0",
     "pako": "^2.1.0",
