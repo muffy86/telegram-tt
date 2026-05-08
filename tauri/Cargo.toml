@@ -29,7 +29,7 @@ log = "0.4.28"
 uuid = { version = "1.18.1", features = ["v4"] }
 url = "2.5.7"
 image      = "0.25.8"
-imageproc  = "0.25.0"
+imageproc  = "0.25.1"
 ab_glyph   = "0.2.32"
 tauri-plugin-os = "2.3.2"
 
