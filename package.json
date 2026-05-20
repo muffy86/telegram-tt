@@ -123,7 +123,7 @@
     "typescript-eslint": "^8.46.4",
     "user-agent-data-types": "^0.4.2",
     "webpack": "^5.102.1",
-    "webpack-dev-server": "^5.2.2"
+    "webpack-dev-server": "^5.2.4"
   },
   "dependencies": {
     "@cryptography/aes": "^0.1.1",
